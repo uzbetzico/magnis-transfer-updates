@@ -15,12 +15,11 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Fetch exact repository commit
-        run: |
-          git init .
-          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
-          git fetch --depth=1 origin "$GITHUB_SHA"
-          git checkout --detach FETCH_HEAD
+      - name: Check out published update channel
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
       - name: Reconstruct and verify full Windows executable
         id: assemble
         run: |
@@ -61,4 +60,4 @@ jobs:
             echo "Release already exists; refusing to replace it."
             exit 0
           fi
-          gh release create "v$VERSION" "$EXE" --repo "$GH_REPO" --target "$GITHUB_SHA" --title "Magnis Transfer Bot v$VERSION" --notes "Verified standalone Windows x86 executable." --latest
+          gh release create "v$VERSION" "$EXE" --repo "$GH_REPO" --target main --title "Magnis Transfer Bot v$VERSION" --notes "Verified standalone Windows x86 executable." --latest
