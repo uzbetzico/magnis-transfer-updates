@@ -1,0 +1,64 @@
+name: Publish verified Windows EXE
+on:
+  push:
+    branches: [main]
+    paths:
+      - latest.json
+      - .github/workflows/publish-release.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: magnis-release
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch exact repository commit
+        run: |
+          git init .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Reconstruct and verify full Windows executable
+        id: assemble
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, re
+          m=json.loads(pathlib.Path("latest.json").read_text())
+          assert m["format"]=="magnis-update-v1"
+          if m["kind"]!="full":
+              with open(os.environ["GITHUB_OUTPUT"],"a") as f: f.write("skip=true\n")
+              raise SystemExit(0)
+          v=m["version"]
+          assert re.fullmatch(r"[0-9]+\.[0-9]+(?:\.[0-9]+)?",v)
+          name=f"Magnis_Transfer_Bot_v{v}_Offline.exe"
+          assert m["asset"]==name
+          root=pathlib.Path("releases")/f"v{v}"
+          out=pathlib.Path("dist")/name
+          out.parent.mkdir(exist_ok=True)
+          h=hashlib.sha256(); n=0
+          with out.open("wb") as f:
+              for i,p in enumerate(m["parts"]):
+                  b=(root/f"full-{i:03d}.bin").read_bytes()
+                  assert len(b)==p["size"] and hashlib.sha256(b).hexdigest()==p["sha256"]
+                  f.write(b);h.update(b);n+=len(b)
+          assert n==m["size"] and h.hexdigest()==m["sha256"]
+          assert out.open("rb").read(2)==b"MZ"
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write(f"skip=false\nversion={v}\nexe={out}\n")
+          PY
+      - name: Publish GitHub Release
+        if: steps.assemble.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ steps.assemble.outputs.version }}
+          EXE: ${{ steps.assemble.outputs.exe }}
+        run: |
+          if gh release view "v$VERSION" --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace it."
+            exit 0
+          fi
+          gh release create "v$VERSION" "$EXE" --repo "$GH_REPO" --target "$GITHUB_SHA" --title "Magnis Transfer Bot v$VERSION" --notes "Verified standalone Windows x86 executable." --latest
