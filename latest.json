@@ -1,23 +1,111 @@
 {
   "format": "magnis-update-v1",
-  "version": "4.3",
+  "version": "4.4",
   "kind": "delta",
-  "asset": "Magnis_Transfer_Bot_v4.3_Offline.exe",
-  "size": 27554816,
-  "sha256": "db1f9828176bb9a189b7bec475bf7b64001f027439e7ad1222a60934080f2c8d",
+  "asset": "Magnis_Transfer_Bot_v4.4_Offline.exe",
+  "size": 28936704,
+  "sha256": "d6476effe695e1d2ec2035ce6d071479d864d85f8e59de9db1966f797595254e",
   "base": {
-    "version": "4.2",
-    "size": 27549184,
-    "sha256": "8e8e0bf01e72ffec546f00ef0e2176e785737f1652c7143b3651d64e80b2d63e"
+    "version": "4.3",
+    "size": 27554816,
+    "sha256": "db1f9828176bb9a189b7bec475bf7b64001f027439e7ad1222a60934080f2c8d"
   },
   "patch": {
-    "size": 69506,
-    "sha256": "3085f49926d4b67066fa5b984b53b58662bd6e6831ae892db3a0a48966b56418"
+    "size": 1440355,
+    "sha256": "68d1759c844f90d3d2e539491d7d9850bb9e16f88ec202583860739dd1aaf671"
   },
   "parts": [
     {
-      "size": 69506,
-      "sha256": "3085f49926d4b67066fa5b984b53b58662bd6e6831ae892db3a0a48966b56418"
+      "size": 65000,
+      "sha256": "846a708ef89533779b162d0724e99d81df196796c656f27bf6acb404e583b900"
+    },
+    {
+      "size": 65000,
+      "sha256": "1236da7bba87b6c0808630b2b756eae4367e7603cc99507eef331b028d4f33a9"
+    },
+    {
+      "size": 65000,
+      "sha256": "a08f428c8cb5737ce61273a3edce9caa0c86e6ee3162d46e2e6a6b6a7254ab78"
+    },
+    {
+      "size": 65000,
+      "sha256": "0b219685b8729746eac7b5319d3e7918ddc4c376019ff9b19b4605a76b8977c0"
+    },
+    {
+      "size": 65000,
+      "sha256": "a6160d0a2d86463e0596cd0b117dcc8b576ced0247b52d1f49813f9a74f6ac6a"
+    },
+    {
+      "size": 65000,
+      "sha256": "6f74d657c134c0057b3326ffc401b7cb58fd2b5b0e5fae08848d74d37b68e4a6"
+    },
+    {
+      "size": 65000,
+      "sha256": "1b26beaad8414001089ac9ed7ef46f8ed9ddf998cc8c7e2f2ea81ddd76b29eaf"
+    },
+    {
+      "size": 65000,
+      "sha256": "1aa5cd1ea41ef4d9d74555ef7c6e7ff5cf8f2479b75d6438b581978f1c5b128c"
+    },
+    {
+      "size": 65000,
+      "sha256": "e74462583c4d275a8ed5b09a4cbc4bebc49ee781c4606b62322186c56a870c93"
+    },
+    {
+      "size": 65000,
+      "sha256": "8d64ae052d968f32099e640df67752c1ae7e25ab1c408a71f1b9f333fa42d959"
+    },
+    {
+      "size": 65000,
+      "sha256": "dee879ab02b54a639bfd5e0dc1d48ee2604e598c15d56d4cc2488077521c974c"
+    },
+    {
+      "size": 65000,
+      "sha256": "ae5d3c1f07f363e45d522f37e8911166bc44e6b1e3afb919218e8d74af2e4436"
+    },
+    {
+      "size": 65000,
+      "sha256": "b56f70a09ad5bf801a546bbb6ad41173fb9aacb73a01f8bf1bb186e3dc1334db"
+    },
+    {
+      "size": 65000,
+      "sha256": "772e5924f130a359733eba8c740ac5e0dea18498ee1b4b3fd9af5d46f09d8ed9"
+    },
+    {
+      "size": 65000,
+      "sha256": "da744b60c841e273573ae3ede73576d7fc10a720d76644999ac52e606d92d53d"
+    },
+    {
+      "size": 65000,
+      "sha256": "d83b8aaa253d9fba74dd0e5743560aaed901e024ad688ad268a6c483148fdd33"
+    },
+    {
+      "size": 65000,
+      "sha256": "eb4b80134a7bbeddaf64cbf0d82000567daae7019ab3ea3be68d985e99524dc4"
+    },
+    {
+      "size": 65000,
+      "sha256": "d1de28bff9c88a5d0cd21ec162fe7cd2680f584d939544acc0f766b18374495f"
+    },
+    {
+      "size": 65000,
+      "sha256": "0e6acfb2ba36dddfeb36294227f49acd450f697d451220209f6ddf208d2f3595"
+    },
+    {
+      "size": 65000,
+      "sha256": "078602ae86c009d4cc3f491dd9ffb7593b5217eee2bb35db6ef1160df68b8c2d"
+    },
+    {
+      "size": 65000,
+      "sha256": "ee9565297f6b33b075b7e04befbf1cc5146a68e6bfb684d35175122bcbdd7909"
+    },
+    {
+      "size": 65000,
+      "sha256": "58152b66dd9aa849109f8dc13f669a811f5138522822e1975d2ee97719cfa583"
+    },
+    {
+      "size": 10355,
+      "sha256": "ecff394debd56dbb32876274b65baa5d60ce553f16b412ee053f70e95344f1ff"
     }
   ]
 }
