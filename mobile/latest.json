@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.5",
-  "version_code": 15,
+  "version": "1.6",
+  "version_code": 16,
   "size": 279141,
-  "sha256": "6b994a1622084dda58bb21a7b6f97aba061d8b129a61ff2475dee4c0edb00471",
-  "notes": "Bir xil och ko'k fon, tiniq ko'k glass tugmalar. Shaffoflik xatosi tuzatildi. Yengil animatsiyalar, doimiy navbar va tezroq sahifa almashishi. Windows yangilanishi kerak emas."
+  "sha256": "63e57aec77f1ae20b6eb8a31f93c555fd5a820fe86919024c5e2b64d92a6ebcb",
+  "notes": "Crystal Blue Glass: kuchliroq shisha yaltirashi, ikki yorug' qirra, tabiiy chuqurlik. Tekis ko'k fon va v1.5 tezkor navbar saqlangan. Windows yangilanishi kerak emas."
 }
