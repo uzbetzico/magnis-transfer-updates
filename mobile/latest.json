@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.6",
-  "version_code": 16,
-  "size": 279141,
-  "sha256": "63e57aec77f1ae20b6eb8a31f93c555fd5a820fe86919024c5e2b64d92a6ebcb",
-  "notes": "Crystal Blue Glass: kuchliroq shisha yaltirashi, ikki yorug' qirra, tabiiy chuqurlik. Tekis ko'k fon va v1.5 tezkor navbar saqlangan. Windows yangilanishi kerak emas."
+  "version": "1.7",
+  "version_code": 17,
+  "size": 283237,
+  "sha256": "4d872bc77ae4821b308861a9e93cafef97cff961ea8f9f1b78dc410cd43526da",
+  "notes": "Liquid Touch: bosilgan joydan tarqaladigan mayin suv to'lqinlari. 360 ms, 30 FPS chegarasi, bir vaqtda bitta to'lqin. Crystal Blue Glass, tezkor navbar va 1C funksiyalari saqlangan."
 }
