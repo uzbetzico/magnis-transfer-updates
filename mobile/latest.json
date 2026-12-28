@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.7",
-  "version_code": 17,
-  "size": 283237,
-  "sha256": "4d872bc77ae4821b308861a9e93cafef97cff961ea8f9f1b78dc410cd43526da",
-  "notes": "Liquid Touch: bosilgan joydan tarqaladigan mayin suv to'lqinlari. 360 ms, 30 FPS chegarasi, bir vaqtda bitta to'lqin. Crystal Blue Glass, tezkor navbar va 1C funksiyalari saqlangan."
+  "version": "1.8",
+  "version_code": 18,
+  "size": 287333,
+  "sha256": "c47e299f7a0b9af5292d50a15a9352549a07e1061b0ba01084c72917bb601fc6",
+  "notes": "Glass ombor va miqdor tanlash oynalari. Tezkor start: omborlar saqlanadi, avtomatik 1C tekshiruvi yo'q. Qoldiq 2 daqiqa keshda, Yangilash tugmasi va vaqt belgisi. Hujjat o'tkazishda jonli qoldiq tekshiruvi saqlanadi."
 }
