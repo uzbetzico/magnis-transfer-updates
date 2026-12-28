@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.4",
-  "version_code": 14,
+  "version": "1.5",
+  "version_code": 15,
   "size": 279141,
-  "sha256": "982b6670fee3d049b9f0b93798736514ed1dfae234fc6574293b71c8ca5d102e",
-  "notes": "Kontrastli Liquid Glass tugmalar: binafsha qidiruv, zumrad skaner, yashil qo'shish, bordo spisaniya, to'q ko'k yordamchi amallar. Suv oqimi animatsiyasi saqlangan."
+  "sha256": "6b994a1622084dda58bb21a7b6f97aba061d8b129a61ff2475dee4c0edb00471",
+  "notes": "Bir xil och ko'k fon, tiniq ko'k glass tugmalar. Shaffoflik xatosi tuzatildi. Yengil animatsiyalar, doimiy navbar va tezroq sahifa almashishi. Windows yangilanishi kerak emas."
 }
