@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.3",
-  "version_code": 13,
+  "version": "1.4",
+  "version_code": 14,
   "size": 279141,
-  "sha256": "6aaeb541d4066a3dac16c95e771541a4febc39ea80393917b761757a3397e5fd",
-  "notes": "Blue Liquid Glass · jonli suv oqimi animatsiyasi, Smart Search navbar, tezkor qidiruv. Windows v4.8 bilan yanada tezroq. v4.7 bilan mos."
+  "sha256": "982b6670fee3d049b9f0b93798736514ed1dfae234fc6574293b71c8ca5d102e",
+  "notes": "Kontrastli Liquid Glass tugmalar: binafsha qidiruv, zumrad skaner, yashil qo'shish, bordo spisaniya, to'q ko'k yordamchi amallar. Suv oqimi animatsiyasi saqlangan."
 }
