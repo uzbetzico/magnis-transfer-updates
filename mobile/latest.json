@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.8",
-  "version_code": 18,
+  "version": "1.9",
+  "version_code": 19,
   "size": 287333,
-  "sha256": "c47e299f7a0b9af5292d50a15a9352549a07e1061b0ba01084c72917bb601fc6",
-  "notes": "Glass ombor va miqdor tanlash oynalari. Tezkor start: omborlar saqlanadi, avtomatik 1C tekshiruvi yo'q. Qoldiq 2 daqiqa keshda, Yangilash tugmasi va vaqt belgisi. Hujjat o'tkazishda jonli qoldiq tekshiruvi saqlanadi."
+  "sha256": "bf134f68d4225d4a1b94fb2dc1b6a12147b310dd58bdd74839f30486c64189d0",
+  "notes": "Qoldiq keshi: 2, 5, 10, 30 daqiqa yoki o'chirish. Tanlov saqlanadi; vaqt o'zgarsa eski kesh tozalanadi. Hujjat o'tkazishda jonli 1C qoldiq tekshiruvi saqlanadi."
 }
