@@ -1,23 +1,23 @@
 {
   "format": "magnis-update-v1",
-  "version": "4.2",
+  "version": "4.3",
   "kind": "delta",
-  "asset": "Magnis_Transfer_Bot_v4.2_Offline.exe",
-  "size": 27549184,
-  "sha256": "8e8e0bf01e72ffec546f00ef0e2176e785737f1652c7143b3651d64e80b2d63e",
+  "asset": "Magnis_Transfer_Bot_v4.3_Offline.exe",
+  "size": 27554816,
+  "sha256": "db1f9828176bb9a189b7bec475bf7b64001f027439e7ad1222a60934080f2c8d",
   "base": {
-    "version": "4.1",
-    "size": 27545088,
-    "sha256": "4aae8ad23a76dd1edb6d7cf790cb25905e943b850fdeabccc04832f1a9475a35"
+    "version": "4.2",
+    "size": 27549184,
+    "sha256": "8e8e0bf01e72ffec546f00ef0e2176e785737f1652c7143b3651d64e80b2d63e"
   },
   "patch": {
-    "size": 52574,
-    "sha256": "33cc01a1ac8edb28869b3d48b473b075d6d52c504dad3972766f0e27ed5bba71"
+    "size": 69506,
+    "sha256": "3085f49926d4b67066fa5b984b53b58662bd6e6831ae892db3a0a48966b56418"
   },
   "parts": [
     {
-      "size": 52574,
-      "sha256": "33cc01a1ac8edb28869b3d48b473b075d6d52c504dad3972766f0e27ed5bba71"
+      "size": 69506,
+      "sha256": "3085f49926d4b67066fa5b984b53b58662bd6e6831ae892db3a0a48966b56418"
     }
   ]
 }
