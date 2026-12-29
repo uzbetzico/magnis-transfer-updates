@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "1.9",
-  "version_code": 19,
-  "size": 287333,
-  "sha256": "bf134f68d4225d4a1b94fb2dc1b6a12147b310dd58bdd74839f30486c64189d0",
-  "notes": "Qoldiq keshi: 2, 5, 10, 30 daqiqa yoki o'chirish. Tanlov saqlanadi; vaqt o'zgarsa eski kesh tozalanadi. Hujjat o'tkazishda jonli 1C qoldiq tekshiruvi saqlanadi."
+  "version": "2.0",
+  "version_code": 20,
+  "size": 295525,
+  "sha256": "4f9b26093a9c56f8af5976acc4088e69fb57f74efc91d81fc96034ce68ec0e3b",
+  "notes": "Barcha qoldiqni yangilash: tanlangan ombor katalogini bir bosishda keshga olish. Windows v4.9 talab qilinadi. Yangi imzo: v1.9 dan bir martalik qo'lda qayta o'rnatish."
 }
