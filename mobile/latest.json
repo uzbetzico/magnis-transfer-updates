@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "2.1",
-  "version_code": 21,
-  "size": 295525,
-  "sha256": "688a8e3fe693d96846322db0033658ba885004b8a546f1e44d34333b2aa3ed3a",
-  "notes": "Hujjat himoyasi faqat savatga taalluqli. Qidiruv, skaner va Update ochiq. Windows v5.0: updater va marker orqali tekshirish tuzatildi. v2.0 bilan bir xil imzo."
+  "version": "2.2",
+  "version_code": 22,
+  "size": 299621,
+  "sha256": "e7f66775498f3209645838264b42b3cfc539e92090c7bca8b408bdb84ce5f237",
+  "notes": "Barcha qoldiq Sync: doimiy telefon xotirasi, nom/PLU/shtrix-kod qidiruvi oflayn, topilmasa ham 1Cga so'rov ketmaydi. Omborlar alohida. Windows v5.0 o'zgarishsiz."
 }
