@@ -1,31 +1,63 @@
 {
   "format": "magnis-update-v1",
-  "version": "5.1",
+  "version": "5.2",
   "kind": "delta",
-  "asset": "Magnis_Transfer_Bot_v5.1_Offline.exe",
+  "asset": "Magnis_Transfer_Bot_v5.2_Offline.exe",
   "size": 28941824,
-  "sha256": "37f3c86ffafd49e8059f60ee1ec9c010e55aead8b1abe53776cb5c50fd827c3f",
+  "sha256": "ad5ea8f5874b406b76f12affa0f44e9d34d28c873b4e0ea4bd4a796a3d598f9c",
   "base": {
-    "version": "5.0",
+    "version": "5.1",
     "size": 28941824,
-    "sha256": "f6af12a9febaaac9998e955f24051fde173b8c46af99b351118b2c68b3468047"
+    "sha256": "37f3c86ffafd49e8059f60ee1ec9c010e55aead8b1abe53776cb5c50fd827c3f"
   },
   "patch": {
-    "size": 272460,
-    "sha256": "a2b7beb8525b1b980fd0d586ab69798e8dda1bebb490b4df38649f4b69862fe9"
+    "size": 1254835,
+    "sha256": "d56fc31e3184a90c5636208e2da10c1c0f9dc04871cbdc10b06eebd096194133"
   },
   "parts": [
     {
       "size": 120000,
-      "sha256": "8bd7667dcdf105ecdf3a1b0bd446eceab9ee098250e33cf1874afd1bac232a80"
+      "sha256": "1d41fb9ea1c7b76fd2ce6a190db2506621380d17242b89395190059ddc2057f9"
     },
     {
       "size": 120000,
-      "sha256": "3d412facdba35c33151887f4682e7429d90ca41da24c7a0003ffd1da6ce84f97"
+      "sha256": "dd0016705f5fcb69eede4e71e6aaa154c683e20e55a4fdc05622cb9d50da9cac"
     },
     {
-      "size": 32460,
-      "sha256": "3de2007fc30bdc2c2f77fbe73d53827bc959e3bd55604cdb26eb467f564d58b9"
+      "size": 120000,
+      "sha256": "ab617e505302f15e1f2339078b41f97927a89fb0680fe8baf34a491ce0235d4b"
+    },
+    {
+      "size": 120000,
+      "sha256": "b676db2590c5526cd07cf73e99c2b9d07e2bdc09c28cdf69dac306f219bac846"
+    },
+    {
+      "size": 120000,
+      "sha256": "3035ae6430b098e6f114659ddb3ac7158b117227d94a66e6ee86eba247a32a60"
+    },
+    {
+      "size": 120000,
+      "sha256": "3e568d83b7b5ca5a283ebb312e6d37a0ce4f956f1e4cb859cfa28217d3898246"
+    },
+    {
+      "size": 120000,
+      "sha256": "d11bd3aa16818329e4b8a59419d44ca3254d0f1aa224af92facd08ef81897dcb"
+    },
+    {
+      "size": 120000,
+      "sha256": "9cb77ff4187eab7d6ea7f055321681411c0b42c2c01d94665d6c50bd96a8f374"
+    },
+    {
+      "size": 120000,
+      "sha256": "72a3ca9a0f6cf95b34093ae99ddd21e2d3209a254d7c22545d8485480c15f3ee"
+    },
+    {
+      "size": 120000,
+      "sha256": "be78779e0c9d2aa20b55724f2f6b3577270439e700aa1248cfe269ec280cb017"
+    },
+    {
+      "size": 54835,
+      "sha256": "b5e0e1898a81117b8381c9b7d7fb6a345a30f02035ef15739cadfc3230c915ca"
     }
   ]
 }

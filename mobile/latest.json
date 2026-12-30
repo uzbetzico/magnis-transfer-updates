@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "2.3",
-  "version_code": 23,
-  "size": 303717,
-  "sha256": "8745e2a92096fa7c10077ffd114a05508a1df39a898ce976713e41f93382ccf4",
-  "notes": "Jonli Sync: yuklangan mahsulotlar soni va foiz. Takroriy katalog kodlari saqlanadi. Hujjat tarixining tarkibi, yaratishdagi qoldiq va narxlar, jami summa. Windows v5.1 kerak."
+  "version": "2.4",
+  "version_code": 24,
+  "size": 311909,
+  "sha256": "dd75ab9a1e88f9eed5a836528e2972c6c641043d15e9f50fd01bebd3ba817290",
+  "notes": "Qabul qilinmagan peremeshcheniye hujjatini tahrirlash: miqdorni almashtirish, mahsulotni olib tashlash va qo'shish; o'sha hujjatga yozish. Windows v5.2 kerak. Spisaniya va qabul qilingan hujjatlar himoyalangan."
 }
