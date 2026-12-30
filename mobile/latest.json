@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "2.5",
-  "version_code": 25,
-  "size": 316005,
-  "sha256": "6808bbce7330a9173aa7a7d4babfb9513af47f134a2ee6631b6ee3409f974897",
-  "notes": "Shaxsiy davomat: eslatmalar, 1C holatini tekshirish, tasdiq bilan kelish/ketish. Windows v5.4 kerak."
+  "version": "2.6",
+  "version_code": 26,
+  "size": 328293,
+  "sha256": "a92b56e2b5ec8afa4fab13757e1466813951aae4aefb73c078d13da1009bbb78",
+  "notes": "Yangi glass Sozlamalar; 6 raqamli PIN bilan app kirish qulfi, PINni almashtirish, fondan qaytganda qulflash. Davomat tasdig'i ham himoyalangan. Windows v5.4 o'zgarmaydi."
 }
