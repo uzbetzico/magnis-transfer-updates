@@ -1,8 +1,8 @@
 {
   "format": "magnis-mobile-update-v1",
-  "version": "2.4",
-  "version_code": 24,
-  "size": 311909,
-  "sha256": "dd75ab9a1e88f9eed5a836528e2972c6c641043d15e9f50fd01bebd3ba817290",
-  "notes": "Qabul qilinmagan peremeshcheniye hujjatini tahrirlash: miqdorni almashtirish, mahsulotni olib tashlash va qo'shish; o'sha hujjatga yozish. Windows v5.2 kerak. Spisaniya va qabul qilingan hujjatlar himoyalangan."
+  "version": "2.5",
+  "version_code": 25,
+  "size": 316005,
+  "sha256": "6808bbce7330a9173aa7a7d4babfb9513af47f134a2ee6631b6ee3409f974897",
+  "notes": "Shaxsiy davomat: eslatmalar, 1C holatini tekshirish, tasdiq bilan kelish/ketish. Windows v5.4 kerak."
 }
