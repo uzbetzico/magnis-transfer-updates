@@ -1,47 +1,39 @@
 {
   "format": "magnis-update-v1",
-  "version": "5.5",
+  "version": "5.6",
   "kind": "delta",
-  "asset": "Magnis_Transfer_Bot_v5.5_Offline.exe",
-  "size": 28941824,
-  "sha256": "70eb3e8e25ca64bcb0b230d20f5d123ec8d45b63a8637354d1dfbae969cdd425",
+  "asset": "Magnis_Transfer_Bot_v5.6_Offline.exe",
+  "size": 28945920,
+  "sha256": "725f392d3373766f8ddcb8e00be11ffd52ae64fb2ff5e8ee043fa3314569ede1",
   "base": {
-    "version": "5.4",
+    "version": "5.5",
     "size": 28941824,
-    "sha256": "a728a4ccc6ab3e49ef6814f5c39e1b64c701f39aa886845b8251257f9945200e"
+    "sha256": "70eb3e8e25ca64bcb0b230d20f5d123ec8d45b63a8637354d1dfbae969cdd425"
   },
   "patch": {
-    "size": 737264,
-    "sha256": "d430dcb17e43110b4f02dda11bcf47f11145f1fea2576042bd0976d43f82d28b"
+    "size": 520869,
+    "sha256": "2ea1d63e5baedf81fa7e4bf488dcba2b7ef814f9e47fbe846d07f34b1e8f913d"
   },
   "parts": [
     {
       "size": 120000,
-      "sha256": "fbf140d9144b21adfaf366020ddc6429f804912920fdebc9a73523d39d5f8742"
+      "sha256": "6df7565cbe63f64d3c4ac24242157b733b56bb635abe8a79b5d99677323a451a"
     },
     {
       "size": 120000,
-      "sha256": "cf876dd60a6f7ff92c9fb050ad0115a65971929a3bc1ce32aa705f99b788d1f5"
+      "sha256": "a1beab0bcd0a7c2ea7d4646781e800875a37c632e32b4ec4161fbec522c96f05"
     },
     {
       "size": 120000,
-      "sha256": "3cf70869aa3b4b147226e4e42c1ca6bf2b0b1b808ca99d4cf9fa5a95659c3545"
+      "sha256": "e4622cb3e4a7f1111aef500e23b9479b7873951ec42aadb1269b394badbf6073"
     },
     {
       "size": 120000,
-      "sha256": "862efa19474bc064ce4095cbf0b3a2fbed0ebefe833f59a8b2cfb19eec19062c"
+      "sha256": "539759f045916f3d9e7576411c79c8e400f3bc2b92d8758648173cd0e8c1eca7"
     },
     {
-      "size": 120000,
-      "sha256": "d4cb4a657c4a694b55fac969f33453d780d33cca5b55b50c65af4207b05e1609"
-    },
-    {
-      "size": 120000,
-      "sha256": "d2b8316a0590c721df654f104ddeb6b96c3eff6457fe8f72db6d18628500ae53"
-    },
-    {
-      "size": 17264,
-      "sha256": "0d740f225aa8144a0b19a838b2753e6e448cef3940ddae91d85f2ead07f29f43"
+      "size": 40869,
+      "sha256": "23a838a79b99edaf9e6f179c63275fca35b2c690bd161d21bc079f538f97d726"
     }
   ]
 }
